@@ -1,0 +1,28 @@
+{
+    "claudeCode.environmentVariables": [
+        {
+            "name": "ANTHROPIC_BASE_URL",
+            "value": "http://127.0.0.1:8080"
+        },
+        {
+            "name": "ANTHROPIC_API_KEY",
+            "value": "sk-local-m5-gemma"
+        },
+        {
+            "name": "NODE_TLS_REJECT_UNAUTHORIZED",
+            "value": "0"
+        },
+        {
+            "name": "NO_PROXY",
+            "value": "127.0.0.1,localhost"
+        },
+        {
+            "name": "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC",
+            "value": "1"
+        },
+        {
+            "name": "ANTHROPIC_AUTH_TOKEN",
+            "value": "local-bypass"
+        }
+    ]
+}
